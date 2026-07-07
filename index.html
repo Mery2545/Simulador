@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Simulador de Estrés Térmico TGBH</title>
+</head>
+<body>
+    <main>
+        <section>
+            <h2>Temperatura de Bulbo Húmedo</h2>
+
+            <p>🌡 Medición 1</p> 
+            <input type="number" id="tbh1">
+            <p>🌡 Medición 2</p> 
+            <input type="number" id="tbh2">
+            <p>🌡 Medición 3</p> 
+            <input type="number" id="tbh3">
+            <p>🌡 Medición 4</p> 
+            <input type="number" id="tbh4">
+            <p>🌡 Medición 5</p> 
+            <input type="number" id="tbh5">
+        </section>
+        <section>
+            <h2>Temperatura Globo</h2>
+
+            <p>🌡 Medición 1</p> 
+            <input type="number" id="tg1">
+            <p>🌡 Medición 2</p> 
+            <input type="number" id="tg2">
+            <p>🌡 Medición 3</p> 
+            <input type="number" id="tg3">
+            <p>🌡 Medición 4</p> 
+            <input type="number" id="tg4">
+            <p>🌡 Medición 5</p> 
+            <input type="number" id="tg5">
+        </section>
+        <section>
+            <select id="actividad">
+                <option>Sentado</option>
+                <option>Caminar</option>
+                <option>Cargar peso</option>
+                <option>Trabajo pesado</option>
+            </select>
+        </section>
+        <input
+        type="number"
+        id="tiempo"
+        placeholder="Minutos">
+        <button onclick="calcular()">
+            Calcular
+        </button>
+        <section>
+            <p id="promedioTBH"></p>
+            <p id="promedioTG"></p>
+            <p id="tgbh"></p>
+            <p id="metabolico"></p>
+            <p id="riesgo"></p>
+        </section>
+        <div id="semaforo"></div>
+        <input
+        type="range"
+        min="0"
+        max="100"
+        value="75"
+        id="trabajo">
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <canvas id="grafico"></canvas>
+    <canvas id="graficoTiempo"></canvas>
+    <script src="script.js"></script>
+
+</body>
+</html>
